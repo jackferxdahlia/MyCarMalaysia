@@ -1,0 +1,5 @@
+{
+  "name": "MyCarMalaysia",
+  "description": "A smart dashboard powered by Gemini that analyzes your salary to recommend the top 50 suitable cars in Malaysia (including EVs & Hybrids), breaking down total ownership costs.",
+  "requestFramePermissions": []
+}
